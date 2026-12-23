@@ -18,16 +18,16 @@
 </head>
 <body>
 <h1>Kebijakan Privasi RaX Camera</h1>
-<p class="date">Berlaku sejak: 27 November 2026</p>
+<p class="date">Berlaku sejak: 23 Desember 2026</p>
 
 <p>RaX Camera ("RaX", "aplikasi") adalah aplikasi kamera Android yang bisa dikontrol dari browser di komputer dalam satu jaringan lokal (Wi-Fi). Aplikasi ini dibuat oleh Robotik Indonesia. Kebijakan ini menjelaskan data apa yang dipakai aplikasi, untuk apa, dan ke mana data itu pergi.</p>
 
 <h2>Ringkasan</h2>
 <ul>
   <li>RaX <strong>tidak mengirim foto, video, suara, atau data pribadi Anda ke server kami atau ke internet.</strong></li>
-  <li>RaX <strong>tidak memakai akun atau analitik.</strong> RaX <strong>menampilkan iklan</strong> dari Google AdMob; layanan iklan ini mengumpulkan sebagian data perangkat (lihat "Iklan").</li>
+  <li>RaX <strong>tidak memakai akun dan tidak membuat analitik sendiri.</strong> RaX <strong>menampilkan iklan</strong> dari Google AdMob; layanan iklan ini mengumpulkan sebagian data perangkat (lihat "Iklan").</li>
   <li>Semua foto dan video tersimpan <strong>di HP Anda sendiri</strong>.</li>
-  <li>Lokasi hanya ditulis ke dalam foto dan video bila Anda menyalakan <strong>Geotag</strong> sendiri. Lokasi tidak pernah dikirim ke kami. Bila Anda juga menyalakan <strong>Cetak alamat di foto</strong>, koordinat dikirim ke layanan alamat bawaan HP untuk mencari nama jalan dan wilayah (lihat "Layanan pihak ketiga").</li>
+  <li>Lokasi hanya ditulis ke dalam foto dan video bila Anda menyalakan <strong>Geotag</strong> sendiri. Lokasi tidak pernah dikirim ke kami. Bila Anda juga menyalakan <strong>Alamat dan koordinat</strong> di menu Cetak di foto, koordinat dikirim ke layanan alamat bawaan HP untuk mencari nama jalan dan wilayah (lihat "Layanan pihak ketiga").</li>
   <li>Data hanya berpindah di <strong>jaringan lokal Anda</strong>, ke komputer yang Anda izinkan sendiri.</li>
 </ul>
 
@@ -47,6 +47,8 @@
 <h2>Data yang disimpan di HP</h2>
 <ul>
   <li><strong>Foto dan video</strong> hasil RaX disimpan di galeri HP, album <code>DCIM/RaX</code>. Anda bisa melihat, membagikan, atau menghapusnya kapan saja lewat aplikasi galeri.</li>
+  <li><strong>Hasil pindai</strong> (dokumen, kartu identitas seperti KTP, tanda tangan) disimpan di folder <code>Documents/RaX</code> sebagai PDF, JPEG, atau PNG. RaX <strong>tidak membaca teks</strong> di dalamnya (tanpa OCR) dan tidak mengirimnya ke internet. Hasil pindai membawa metadata yang sama seperti foto (termasuk lokasi bila Geotag menyala); berhati-hatilah saat membagikan hasil pindai KTP.</li>
+  <li><strong>Hasil pindai barcode/QR</strong> hanya ditampilkan di layar. RaX tidak menyimpannya; tautan dibuka hanya bila Anda menekan "Buka tautan".</li>
   <li><strong>Metadata di dalam file</strong>: waktu pengambilan dengan zona waktu, merek dan model HP, nama HP yang Anda tentukan, nama aplikasi, dan data kamera (misalnya exposure dan ISO). Bila <strong>Geotag</strong> menyala, file juga berisi <strong>lokasi</strong> tempat foto atau video diambil. Metadata ini ikut terbawa bila file Anda bagikan atau unggah ke tempat lain; matikan Geotag bila Anda tidak ingin lokasi ikut tersimpan.</li>
   <li><strong>Indeks kecil</strong> berisi daftar file hasil RaX, agar komputer hanya melihat file buatan RaX dan tidak bisa melihat foto lain di HP.</li>
   <li><strong>Pengaturan aplikasi</strong>, misalnya nama HP yang Anda tentukan dan pilihan kamera.</li>
@@ -60,14 +62,17 @@
   <li>melihat pratinjau kamera bersuara beresolusi rendah,</li>
   <li>mengontrol kamera (foto, rekam, pengaturan),</li>
   <li>melihat status HP seperti persentase baterai,</li>
-  <li>melihat dan <strong>mengunduh salinan</strong> foto dan video hasil RaX.</li>
+  <li>melihat dan <strong>mengunduh salinan</strong> foto, video, dan hasil pindai RaX (termasuk hasil pindai KTP).</li>
 </ul>
 <p>Data ini dikirim langsung dari HP ke komputer di jaringan yang sama, tanpa melewati server kami. Mengunduh hanya membuat salinan; file di HP tidak dipindah atau dihapus. Server di HP hanya berjalan selama RaX terbuka di layar dan <strong>Kontrol dari PC</strong> menyala. Akses bisa Anda hentikan dengan mematikan fitur ini, atau dicabut dengan tombol <strong>Putuskan semua PC</strong> di aplikasi.</p>
 <p>Koneksi di jaringan lokal memakai HTTP biasa (tanpa enkripsi). Gunakan RaX di jaringan Wi-Fi yang Anda percaya, bukan Wi-Fi umum.</p>
 
 <h2>Layanan pihak ketiga</h2>
-<p>Bila <strong>Cetak alamat di foto</strong> menyala, RaX memakai <strong>layanan alamat bawaan Android (Geocoder)</strong> untuk mengubah koordinat menjadi nama jalan, kelurahan/desa, kecamatan, kota/kabupaten, dan provinsi. Di sebagian besar HP layanan ini disediakan Google, sehingga <strong>koordinat tempat foto diambil dikirim ke Google</strong> saat alamat dicari (butuh internet). RaX tidak mengirim foto, nama HP, atau data lain ke layanan ini. Kebijakan Google: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>. Bila fitur ini mati, tidak ada koordinat yang dikirim ke mana pun.</p>
-<p>Untuk memindai QR sesi komputer, RaX memakai <strong>pemindai kode dari Google Play Services (Google ML Kit)</strong>. Pemindaian berlangsung di HP. Google dapat mengumpulkan data diagnostik dan penggunaan yang terbatas sesuai kebijakan Google: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> dan <a href="https://developers.google.com/ml-kit/terms">https://developers.google.com/ml-kit/terms</a>. RaX tidak menerima gambar dari pemindai ini, hanya isi QR yang dipindai.</p>
+<p>Bila <strong>Alamat dan koordinat</strong> di menu Cetak di foto menyala, RaX memakai <strong>layanan alamat bawaan Android (Geocoder)</strong> untuk mengubah koordinat menjadi nama jalan, kelurahan/desa, kecamatan, kota/kabupaten, dan provinsi. Di sebagian besar HP layanan ini disediakan Google, sehingga <strong>koordinat tempat foto diambil dikirim ke Google</strong> saat alamat dicari (butuh internet). RaX tidak mengirim foto, nama HP, atau data lain ke layanan ini. Kebijakan Google: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>. Bila fitur ini mati, tidak ada koordinat yang dikirim ke mana pun.</p>
+<p>Untuk memindai QR sesi komputer, RaX memakai <strong>pemindai kode dari Google Play Services (Google ML Kit)</strong>. Pemindaian berlangsung di HP. Google dapat mengumpulkan data diagnostik dan penggunaan yang terbatas sesuai kebijakan Google: <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a> dan <a href="https://developers.google.com/ml-kit/terms">https://developers.google.com/ml-kit/terms</a>. RaX tidak menerima gambar dari pemindai ini, hanya isi QR yang dipindai. Pemindai yang sama dipakai untuk fitur <strong>Pindai barcode/QR</strong>.</p>
+<p>Untuk <strong>Pindai dokumen, KTP, dan tanda tangan</strong>, RaX memakai <strong>pemindai dokumen dari Google Play Services (Google ML Kit Document Scanner)</strong>. Pemindaian dan pemotongan tepi berlangsung di HP; gambar hasil pindai diserahkan ke RaX dan disimpan di HP. Google dapat mengumpulkan data diagnostik dan penggunaan yang terbatas sesuai kebijakan Google di atas.</p>
+
+<p><strong>Foto dengan isyarat tangan</strong> bawaannya mati dan RaX meminta persetujuan saat pertama dinyalakan. Gambar kamera diperiksa di HP dengan pustaka <strong>MediaPipe</strong> dari Google; gambar tidak disimpan dan tidak dikirim. Pustaka itu mengirim data kinerja dan pemakaian pustaka ke Google (https://policies.google.com/privacy, keterangan: https://developers.google.com/edge/mediapipe/solutions/privacy). Selama fitur mati, pustaka tidak dijalankan.</p>
 
 <h2>Iklan</h2>
 <p>RaX gratis dan dibiayai iklan dari <strong>Google AdMob</strong>:</p>
@@ -77,7 +82,7 @@
   <li>iklan layar penuh yang kadang muncul <strong>sebelum</strong> Anda menghubungkan HP ke komputer (paling sering sekali dalam 10 menit, tidak pernah saat merekam).</li>
 </ul>
 <p>Untuk menampilkan dan mengukur iklan, Google dapat mengumpulkan dan memakai data seperti <strong>ID iklan perangkat</strong>, alamat IP, jenis dan pengaturan perangkat, serta interaksi dengan iklan, sesuai kebijakan Google: <a href="https://policies.google.com/technologies/partner-sites">https://policies.google.com/technologies/partner-sites</a> dan <a href="https://policies.google.com/privacy">https://policies.google.com/privacy</a>. RaX tidak memberikan foto, video, suara, lokasi, atau nama HP Anda kepada layanan iklan.</p>
-<p>Bila hukum di wilayah Anda mewajibkannya (misalnya di Eropa), RaX menampilkan formulir persetujuan dari Google sebelum iklan dimuat, dan pilihan itu bisa diubah lewat <strong>Pengaturan &gt; Info &gt; Pengaturan privasi iklan</strong>. Anda juga bisa menghapus atau mengganti ID iklan di Setelan HP &gt; Google &gt; Iklan (nama menu bisa berbeda tiap merek HP).</p>
+<p>Bila hukum di wilayah Anda mewajibkannya (misalnya di Eropa), RaX menampilkan formulir persetujuan dari Google sebelum iklan dimuat, dan pilihan itu bisa diubah lewat <strong>Pengaturan &gt; HP &amp; layar &gt; Pengaturan privasi iklan</strong>. Anda juga bisa menghapus atau mengganti ID iklan di Setelan HP &gt; Google &gt; Iklan (nama menu bisa berbeda tiap merek HP).</p>
 
 <h2>Anak-anak</h2>
 <p>RaX tidak ditujukan khusus untuk anak-anak dan tidak dengan sengaja mengumpulkan data pribadi dari siapa pun.</p>
