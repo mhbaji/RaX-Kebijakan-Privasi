@@ -9,7 +9,7 @@ RaX Camera ("RaX", "aplikasi") adalah aplikasi kamera Android yang bisa dikontro
 - RaX **tidak mengirim foto, video, suara, atau data pribadi Anda ke server kami atau ke internet.**
 - RaX **tidak memakai akun dan tidak membuat analitik sendiri.** RaX **menampilkan iklan** dari Google AdMob; layanan iklan ini mengumpulkan sebagian data perangkat (lihat "Iklan").
 - Semua foto dan video tersimpan **di HP Anda sendiri**.
-- Lokasi hanya ditulis ke dalam foto dan video bila Anda menyalakan **Geotag** sendiri. Lokasi tidak pernah dikirim ke kami. Bila Anda juga menyalakan **Alamat dan koordinat** di menu Cetak di foto, koordinat dikirim ke layanan alamat bawaan HP untuk mencari nama jalan dan wilayah (lihat "Layanan pihak ketiga").
+- Lokasi hanya ditulis ke dalam foto dan video bila Anda menyalakan **Geotag** sendiri. Lokasi tidak pernah dikirim ke kami. Menyalakan Geotag juga menyalakan **Alamat dan koordinat** di foto (mematikan salah satunya mematikan keduanya), sehingga koordinat dikirim ke layanan alamat bawaan HP untuk mencari nama jalan dan wilayah (lihat "Layanan pihak ketiga").
 - Data hanya berpindah di **jaringan lokal Anda**, ke komputer yang Anda izinkan sendiri.
 
 ## Izin yang diminta dan kegunaannya
@@ -53,7 +53,7 @@ Koneksi di jaringan lokal memakai HTTP biasa (tanpa enkripsi). Gunakan RaX di ja
 
 ## Layanan pihak ketiga
 
-Bila **Alamat dan koordinat** di menu Cetak di foto menyala, RaX memakai **layanan alamat bawaan Android (Geocoder)** untuk mengubah koordinat menjadi nama jalan, kelurahan/desa, kecamatan, kota/kabupaten, dan provinsi. Di sebagian besar HP layanan ini disediakan Google, sehingga **koordinat tempat foto diambil dikirim ke Google** saat alamat dicari (butuh internet). RaX tidak mengirim foto, nama HP, atau data lain ke layanan ini. Kebijakan Google: https://policies.google.com/privacy. Bila fitur ini mati, tidak ada koordinat yang dikirim ke mana pun.
+Bila **Geotag** menyala (alamat dan koordinat ikut dicetak di foto), RaX memakai **layanan alamat bawaan Android (Geocoder)** untuk mengubah koordinat menjadi nama jalan, kelurahan/desa, kecamatan, kota/kabupaten, dan provinsi. Di sebagian besar HP layanan ini disediakan Google, sehingga **koordinat tempat foto diambil dikirim ke Google** saat alamat dicari (butuh internet). RaX tidak mengirim foto, nama HP, atau data lain ke layanan ini. Kebijakan Google: https://policies.google.com/privacy. Bila Geotag mati, tidak ada koordinat yang dikirim ke mana pun.
 
 Untuk memindai QR sesi komputer, RaX memakai **pemindai kode dari Google Play Services (Google ML Kit)**. Pemindaian berlangsung di HP. Google dapat mengumpulkan data diagnostik dan penggunaan yang terbatas sesuai kebijakan Google: https://policies.google.com/privacy dan https://developers.google.com/ml-kit/terms. RaX tidak menerima gambar dari pemindai ini, hanya isi QR yang dipindai. Pemindai yang sama dipakai untuk fitur **Pindai barcode/QR**.
 
